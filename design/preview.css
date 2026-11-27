@@ -1,0 +1,23 @@
+html, body { margin: 0; }
+[hidden] { display: none !important; }
+.volume { width: 1440px; height: 1440px; position: relative; }
+.garden-view { position: relative; height: 1040px; overflow: hidden; border-radius: 28px; }
+.garden-reference { width: 100%; height: 100%; object-fit: cover; object-position: center 57%; }
+.board { position:absolute; inset:0; }
+.board svg { width:100%; height:100%; display:block; }
+.piece { cursor:pointer; }
+.piece:hover { filter:drop-shadow(0 0 7px #fff7cf); }
+.piece:focus-visible { outline:none; filter:drop-shadow(0 0 10px #fffbd6); }
+.control-surface { border-radius: 28px; background: rgba(235, 239, 229, .94); padding: 24px 32px; box-sizing: border-box; color: var(--r-label-primary); }
+#garden-controls { margin-bottom: 16px; height: 384px; display: flex; flex-direction: column; gap: 14px; }
+.title-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.title-copy { display: flex; flex-direction: column; gap: 5px; }
+.action-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.actions { display: flex; gap: 8px; }
+.bloom { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); padding: 16px 28px; border-radius: 24px; background: #eef8e9ee; color: #24472c; font: 600 20px sans-serif; box-shadow: 0 8px 30px #1d2c2533; white-space: nowrap; }
+.menu { height: 1440px; display: flex; flex-direction: column; gap: 26px; }
+.garden-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; flex: 1; }
+.garden-list sui-button { display: flex; width: 100%; }
+.garden-choice { display: flex; flex-direction: column; gap: 5px; align-items: center; padding: 9px 0; }
+
+#instruction { min-height:72px; }

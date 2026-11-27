@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glow Links — light garden design</title>
+  <link rel="stylesheet" href="runtime/tokens.css">
+  <link rel="stylesheet" href="preview.css">
+  <script src="runtime/components.js" defer></script>
+  <script src="preview.js" defer></script>
+</head>
+<body>
+<sui-preview-stage>
+  <main id="garden-volume" class="volume" data-region="garden-volume"
+    data-design-note="Main PICO Volumetric WindowContainer, 1440x1440x1440 dp. The image and perspective grid illustrate the 3D scene only; native rendering uses the authored garden and interactive ECS stones, bridge handles and landing guides.">
+    <section id="play-page" data-region="play-page">
+      <section id="garden-controls" class="control-surface" data-region="garden-controls"
+        data-design-note="Native SpatialUI controls under PicoTheme with one Regular material backdrop. Root control panel is part of the Volume content; it does not move or resize puzzle nodes independently.">
+        <div class="title-row">
+          <div class="title-copy">
+            <sui-text id="level-name" text="First Steps" text-style="titleLarge"></sui-text>
+            <sui-text id="progress-text" text="Garden 1 of 20 · 0 bridge moves · 0 of 1 flowers" text-style="bodyMedium" color="var(--r-label-secondary)"></sui-text>
+            <sui-text id="rating" text="3 of 3 stars" text-style="bodySmall" color="var(--r-label-secondary)" hidden></sui-text>
+          </div>
+          <sui-button id="gardens" size="regular" container-color="var(--r-fill-tertiary)" content-color="var(--r-label-primary)" action="showGardens">
+            <sui-text text="Gardens"></sui-text>
+          </sui-button>
+        </div>
+        <sui-text id="instruction" text="Pinch the bright bridge handle, then land on a green guide." text-style="bodyLarge" max-lines="3"></sui-text>
+        <div class="action-row" data-region="puzzle-actions">
+          <div class="actions">
+            <sui-button id="undo" size="regular" disabled container-color="var(--r-fill-tertiary)" content-color="var(--r-label-primary)" action="undo"><sui-text text="Undo"></sui-text></sui-button>
+            <sui-button id="reset" size="regular" container-color="var(--r-fill-tertiary)" content-color="var(--r-label-primary)" action="reset"><sui-text text="Reset"></sui-text></sui-button>
+            <sui-button id="hint" size="regular" container-color="var(--r-fill-tertiary)" content-color="var(--r-label-primary)" action="hint"><sui-text text="Hint"></sui-text></sui-button>
+          </div>
+          <sui-button id="put-back" size="regular" hidden action="cancelPickup" container-color="var(--r-fill-tertiary)" content-color="var(--r-label-primary)"><sui-text text="Put back"></sui-text></sui-button>
+          <sui-button id="next" size="regular" hidden action="nextGarden"><sui-text text="Next garden"></sui-text></sui-button>
+        </div>
+        <sui-text id="notice" text="Take your time. Your progress is saved." text-style="bodySmall" color="var(--r-label-secondary)"></sui-text>
+      </section>
+      <div id="garden-view" class="garden-view" data-region="garden-view"
+        data-design-note="3D garden appearance reference and simulated puzzle interaction, not native model proof. Native scene uses X/Z tile plane, Y-up, north toward -Z, fixed stones, movable bridges, a light seed and reachable islands.">
+        <img class="garden-reference" src="assets/garden-overhead.jpeg" alt="Realistic miniature wooden garden with ferns, moss, terracotta pots and an open puzzle area">
+        <div id="board" class="board" role="group" aria-label="Light bridge puzzle"></div>
+        <div id="garden-bloom" class="bloom" hidden aria-live="polite">Your garden is in bloom</div>
+      </div>
+
+    </section>
+    <section id="gardens-page" class="menu control-surface" hidden data-region="gardens-page"
+      data-design-note="Level-selection surface with twenty accessible Play garden commands, solved state and best buds. All gardens are available; selecting one resets its working board while retaining saved completion. Back returns to the current board.">
+      <div class="title-row">
+        <div class="title-copy"><sui-text text="Your light gardens" text-style="titleLarge"></sui-text><sui-text id="collection-progress" text="0 of 20 gardens in bloom" text-style="bodyMedium"></sui-text></div>
+        <sui-button id="back" size="regular" container-color="var(--r-fill-tertiary)" content-color="var(--r-label-primary)" action="returnToGarden"><sui-text text="Back"></sui-text></sui-button>
+      </div>
+      <div id="garden-list" class="garden-list" role="group" aria-label="Twenty gardens" data-region="garden-list"></div>
+      <sui-text text="No timer. No rush. Replay a favorite or discover a new path." text-style="bodyMedium"></sui-text>
+    </section>
+  </main>
+</sui-preview-stage>
+<script type="application/json" id="preview-resources">{"files":["assets/garden-overhead.jpeg","assets/gardens.json","assets/app-icon/icon_bg.png","assets/app-icon/icon_fg2.png","assets/app-icon/icon_preview.png"]}</script>
+</body>
+</html>

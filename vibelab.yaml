@@ -1,0 +1,36 @@
+app:
+  name: "Glow Links"
+  slogan: "Carry the light. Let your garden bloom."
+  description: |-
+    Bring a quiet garden to life, one bridge at a time. Glow Links is a spatial puzzle where you lift fixed-length light bridges between stone islands until the light reaches a flower.
+
+    Explore 20 gardens at your own pace, without a timer or forced movement. Move the light within a connected island, pick up a reachable bridge, and place it across a matching free gap. Bridges keep their length and cannot cross.
+
+    Large raised handles support hand and controller interaction. Undo, reset, contextual hints and Put back make experimentation easy. Earn stars and keep your progress and personal bests on your device. English instructions and a garden collection are included.
+
+    Bridge rules and puzzle layouts are adapted from Dan Kondratyuk's MIT-licensed Nodulus. This edition adds a botanical environment, native PICO Spatial UI and VR bridge interaction.
+  tags: ["休闲益智"]
+  category: "game"
+  icon: "assets/icon.jpg"
+  landscape: "assets/landscape.jpg"
+  detail_images:
+    - "assets/detail-1.jpg"
+    - "assets/detail-2.jpg"
+    - "assets/detail-3.jpg"
+    - "assets/detail-4.jpg"
+    - "assets/detail-5.jpg"
+  videos: []
+version:
+  name: "V1.0.0"
+  notes: |-
+    First release: 20 bridge puzzles in a horizontal garden.
+    Added hand/controller bridge movement, undo, reset, hints and local progress.
+    Improved handle size, control visibility and cached scene updates.
+build:
+  repo_url: "https://github.com/shanzhasuan/pico-glow-links"
+  repo_visibility: "public"
+  tech_stack: "android_spatial"
+  ai_tool: "Trae CLI"
+  ai_model: "GPT-6.1-Sol"
+  features: ["hand_tracking", "controller_support"]
+  teammates: []

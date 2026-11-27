@@ -1,0 +1,7876 @@
+{
+  "schemaVersion": 2,
+  "rules": "light-bridges",
+  "attribution": {
+    "project": "Nodulus",
+    "author": "Dan Kondratyuk",
+    "license": "MIT",
+    "url": "https://github.com/Hyperparticle/nodulus",
+    "commit": "fbf9ee50e86dc22b95332edd292721e51f4812bf"
+  },
+  "levels": [
+    {
+      "id": 1,
+      "name": "First Steps",
+      "instruction": "Pinch the bright handle to lift the bridge. Drop it on the green guide to the right, or tap that guide.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 3,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 5,
+          "y": 0,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 1,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 2,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 3,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 4,
+          "b": 5,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 1,
+          "initialField": 0
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        5
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "First Steps",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 1,
+          "field": 1
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 3
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 4
+        }
+      ],
+      "referenceMoves": 4
+    },
+    {
+      "id": 2,
+      "name": "Roundabout",
+      "instruction": "Carry the light around the bend. Choose a glowing hinge, lift the bridge, and find a matching gap.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 2,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 3,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 4,
+          "y": 0,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 1,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 5,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 3,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 4,
+          "b": 5,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 7,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 5,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 1,
+          "initialField": 0
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        7
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Roundabout",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 1,
+          "field": 1
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 3
+        },
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 4
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 7
+        },
+        {
+          "bridge": 0,
+          "anchor": 5,
+          "field": 5
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 6
+        }
+      ],
+      "referenceMoves": 6
+    },
+    {
+      "id": 3,
+      "name": "Pieces",
+      "instruction": "Several bridges are waiting in the garden. Connect their stones to bring them within reach.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 2,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 4,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 5,
+          "y": 0,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 4,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 5,
+          "length": 2,
+          "conflicts": [
+            4
+          ]
+        },
+        {
+          "id": 4,
+          "a": 3,
+          "b": 4,
+          "length": 3,
+          "conflicts": [
+            3
+          ]
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 8,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 7,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 5,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 6,
+          "b": 7,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 1,
+          "initialField": 2
+        },
+        {
+          "id": 2,
+          "length": 2,
+          "initialField": 3
+        },
+        {
+          "id": 3,
+          "length": 3,
+          "initialField": 5
+        },
+        {
+          "id": 4,
+          "length": 1,
+          "initialField": 8
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        8
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Pieces",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 6
+        },
+        {
+          "bridge": 4,
+          "anchor": 6,
+          "field": 7
+        },
+        {
+          "bridge": 2,
+          "anchor": 2,
+          "field": 1
+        }
+      ],
+      "referenceMoves": 3
+    },
+    {
+      "id": 4,
+      "name": "Bridge",
+      "instruction": "Short and long bridges fit different gaps. A bridge keeps its length when you carry it.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 6,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 6,
+          "y": 1,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 1,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 2,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 3,
+          "b": 4,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 3,
+          "b": 5,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 5,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 1,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 2,
+          "initialField": 1
+        },
+        {
+          "id": 2,
+          "length": 2,
+          "initialField": 3
+        },
+        {
+          "id": 3,
+          "length": 2,
+          "initialField": 4
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        6
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Bridge",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 1,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 5
+        }
+      ],
+      "referenceMoves": 2
+    },
+    {
+      "id": 5,
+      "name": "Ladder",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 3,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 5,
+          "y": 0,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 4,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 5,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 6,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 5,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 4,
+          "b": 7,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 5,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 1,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 2,
+          "initialField": 5
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        7
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Ladder",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 3
+        },
+        {
+          "bridge": 1,
+          "anchor": 3,
+          "field": 4
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 6
+        },
+        {
+          "bridge": 1,
+          "anchor": 5,
+          "field": 7
+        }
+      ],
+      "referenceMoves": 4
+    },
+    {
+      "id": 6,
+      "name": "Broken",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 3,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 4,
+          "y": 2,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 4,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 5,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 7,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 5,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 4,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 6,
+          "b": 7,
+          "length": 2,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 1,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 2,
+          "initialField": 4
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        7
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Broken",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 3
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 1
+        },
+        {
+          "bridge": 1,
+          "anchor": 2,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 1,
+          "field": 7
+        },
+        {
+          "bridge": 1,
+          "anchor": 4,
+          "field": 8
+        }
+      ],
+      "referenceMoves": 5
+    },
+    {
+      "id": 7,
+      "name": "Barrier",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 2,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 3,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 4,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 6,
+          "y": 1,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 2,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 5,
+          "length": 2,
+          "conflicts": [
+            4
+          ]
+        },
+        {
+          "id": 4,
+          "a": 3,
+          "b": 4,
+          "length": 2,
+          "conflicts": [
+            3
+          ]
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 6,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 5,
+          "b": 7,
+          "length": 2,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 1,
+          "initialField": 1
+        },
+        {
+          "id": 2,
+          "length": 2,
+          "initialField": 4
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        7
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Barrier",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 1,
+          "anchor": 1,
+          "field": 2
+        },
+        {
+          "bridge": 2,
+          "anchor": 3,
+          "field": 5
+        },
+        {
+          "bridge": 1,
+          "anchor": 1,
+          "field": 1
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 3
+        },
+        {
+          "bridge": 0,
+          "anchor": 5,
+          "field": 6
+        }
+      ],
+      "referenceMoves": 5
+    },
+    {
+      "id": 8,
+      "name": "Loop",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 6,
+          "y": 1,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 7,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 5,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 6,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 5,
+          "b": 9,
+          "length": 3,
+          "conflicts": [
+            8
+          ]
+        },
+        {
+          "id": 8,
+          "a": 6,
+          "b": 7,
+          "length": 2,
+          "conflicts": [
+            7
+          ]
+        },
+        {
+          "id": 9,
+          "a": 6,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 1,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 3,
+          "initialField": 2
+        },
+        {
+          "id": 2,
+          "length": 2,
+          "initialField": 6
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        9
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Loop",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 3
+        },
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 5
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 9
+        },
+        {
+          "bridge": 2,
+          "anchor": 6,
+          "field": 8
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 1
+        },
+        {
+          "bridge": 2,
+          "anchor": 7,
+          "field": 4
+        },
+        {
+          "bridge": 1,
+          "anchor": 1,
+          "field": 7
+        }
+      ],
+      "referenceMoves": 7
+    },
+    {
+      "id": 9,
+      "name": "Back and Forth",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 2,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 3,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 4,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 5,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 6,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 6,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 8,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 8,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 9,
+          "y": 1,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 3,
+          "length": 2,
+          "conflicts": [
+            1
+          ]
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 2,
+          "conflicts": [
+            0
+          ]
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 4,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 6,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 3,
+          "b": 5,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 4,
+          "b": 8,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 5,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 5,
+          "b": 9,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 6,
+          "b": 7,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 9,
+          "a": 7,
+          "b": 11,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 8,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 11,
+          "a": 8,
+          "b": 10,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 12,
+          "a": 9,
+          "b": 12,
+          "length": 3,
+          "conflicts": [
+            13
+          ]
+        },
+        {
+          "id": 13,
+          "a": 10,
+          "b": 11,
+          "length": 2,
+          "conflicts": [
+            12
+          ]
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 3,
+          "initialField": 9
+        },
+        {
+          "id": 2,
+          "length": 1,
+          "initialField": 10
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        12
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Back and Forth",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 4
+        },
+        {
+          "bridge": 0,
+          "anchor": 5,
+          "field": 7
+        },
+        {
+          "bridge": 2,
+          "anchor": 9,
+          "field": 6
+        },
+        {
+          "bridge": 2,
+          "anchor": 6,
+          "field": 8
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 3
+        },
+        {
+          "bridge": 2,
+          "anchor": 6,
+          "field": 6
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 12
+        }
+      ],
+      "referenceMoves": 7
+    },
+    {
+      "id": 10,
+      "name": "Switcheroo",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 2,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 4,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 5,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 6,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 6,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 8,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 8,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 9,
+          "y": 1,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 3,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 5,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 2,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 6,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 3,
+          "b": 4,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 4,
+          "b": 5,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 9,
+          "length": 2,
+          "conflicts": [
+            8
+          ]
+        },
+        {
+          "id": 7,
+          "a": 5,
+          "b": 7,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 6,
+          "b": 7,
+          "length": 2,
+          "conflicts": [
+            6
+          ]
+        },
+        {
+          "id": 9,
+          "a": 6,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 7,
+          "b": 11,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 11,
+          "a": 8,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 12,
+          "a": 8,
+          "b": 10,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 13,
+          "a": 9,
+          "b": 12,
+          "length": 3,
+          "conflicts": [
+            14
+          ]
+        },
+        {
+          "id": 14,
+          "a": 10,
+          "b": 11,
+          "length": 2,
+          "conflicts": [
+            13
+          ]
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 3,
+          "initialField": 3
+        },
+        {
+          "id": 2,
+          "length": 1,
+          "initialField": 5
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        12
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Switcheroo",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 4
+        },
+        {
+          "bridge": 2,
+          "anchor": 4,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 8
+        },
+        {
+          "bridge": 2,
+          "anchor": 2,
+          "field": 7
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 1
+        },
+        {
+          "bridge": 2,
+          "anchor": 7,
+          "field": 9
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 12
+        },
+        {
+          "bridge": 2,
+          "anchor": 8,
+          "field": 11
+        },
+        {
+          "bridge": 0,
+          "anchor": 8,
+          "field": 6
+        },
+        {
+          "bridge": 2,
+          "anchor": 9,
+          "field": 5
+        },
+        {
+          "bridge": 1,
+          "anchor": 5,
+          "field": 13
+        }
+      ],
+      "referenceMoves": 11
+    },
+    {
+      "id": 11,
+      "name": "Patience",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 2,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 2,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 5,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 6,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 7,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 7,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 8,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 13,
+          "x": 9,
+          "y": 1,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 3,
+          "length": 2,
+          "conflicts": [
+            1
+          ]
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 2,
+          "conflicts": [
+            0
+          ]
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 5,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 3,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 8,
+          "length": 3,
+          "conflicts": [
+            7
+          ]
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 6,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 5,
+          "b": 6,
+          "length": 2,
+          "conflicts": [
+            5
+          ]
+        },
+        {
+          "id": 8,
+          "a": 5,
+          "b": 7,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 9,
+          "a": 6,
+          "b": 9,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 7,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 11,
+          "a": 7,
+          "b": 12,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 12,
+          "a": 8,
+          "b": 10,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 13,
+          "a": 9,
+          "b": 11,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 14,
+          "a": 10,
+          "b": 11,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 15,
+          "a": 10,
+          "b": 13,
+          "length": 2,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 3,
+          "initialField": 2
+        },
+        {
+          "id": 2,
+          "length": 1,
+          "initialField": 4
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        13
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Patience",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 6
+        },
+        {
+          "bridge": 2,
+          "anchor": 4,
+          "field": 3
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 1
+        },
+        {
+          "bridge": 2,
+          "anchor": 2,
+          "field": 8
+        },
+        {
+          "bridge": 1,
+          "anchor": 5,
+          "field": 11
+        },
+        {
+          "bridge": 2,
+          "anchor": 7,
+          "field": 10
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 5
+        },
+        {
+          "bridge": 2,
+          "anchor": 8,
+          "field": 4
+        },
+        {
+          "bridge": 2,
+          "anchor": 4,
+          "field": 3
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 6
+        },
+        {
+          "bridge": 2,
+          "anchor": 4,
+          "field": 4
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 12
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 15
+        }
+      ],
+      "referenceMoves": 13
+    },
+    {
+      "id": 12,
+      "name": "Slick",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 4,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 6,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 6,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 7,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 7,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 8,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 9,
+          "y": 1,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 3,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 4,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 2,
+          "b": 5,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 3,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 3,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 4,
+          "b": 8,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 5,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 5,
+          "b": 7,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 6,
+          "b": 10,
+          "length": 3,
+          "conflicts": [
+            9
+          ]
+        },
+        {
+          "id": 9,
+          "a": 7,
+          "b": 8,
+          "length": 2,
+          "conflicts": [
+            8
+          ]
+        },
+        {
+          "id": 10,
+          "a": 7,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 11,
+          "a": 8,
+          "b": 11,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 12,
+          "a": 9,
+          "b": 10,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 13,
+          "a": 10,
+          "b": 12,
+          "length": 2,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 3,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 2,
+          "initialField": 1
+        },
+        {
+          "id": 2,
+          "length": 1,
+          "initialField": 3
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        12
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Slick",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 5
+        },
+        {
+          "bridge": 1,
+          "anchor": 4,
+          "field": 9
+        },
+        {
+          "bridge": 2,
+          "anchor": 4,
+          "field": 10
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 7
+        },
+        {
+          "bridge": 2,
+          "anchor": 7,
+          "field": 6
+        },
+        {
+          "bridge": 2,
+          "anchor": 6,
+          "field": 4
+        },
+        {
+          "bridge": 2,
+          "anchor": 3,
+          "field": 3
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 0
+        },
+        {
+          "bridge": 2,
+          "anchor": 3,
+          "field": 4
+        },
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 8
+        },
+        {
+          "bridge": 2,
+          "anchor": 6,
+          "field": 6
+        },
+        {
+          "bridge": 1,
+          "anchor": 5,
+          "field": 13
+        }
+      ],
+      "referenceMoves": 12
+    },
+    {
+      "id": 13,
+      "name": "Deep End",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 2,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 2,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 2,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 4,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 13,
+          "x": 5,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 14,
+          "x": 5,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 15,
+          "x": 5,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 16,
+          "x": 6,
+          "y": 1,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 6,
+          "length": 2,
+          "conflicts": [
+            3
+          ]
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 3,
+          "conflicts": [
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 8,
+          "length": 2,
+          "conflicts": [
+            6
+          ]
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 7,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 5,
+          "length": 2,
+          "conflicts": [
+            4
+          ]
+        },
+        {
+          "id": 7,
+          "a": 4,
+          "b": 10,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 5,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 9,
+          "a": 5,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 6,
+          "b": 7,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 11,
+          "a": 6,
+          "b": 11,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 12,
+          "a": 7,
+          "b": 15,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 13,
+          "a": 8,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 14,
+          "a": 8,
+          "b": 16,
+          "length": 3,
+          "conflicts": [
+            16,
+            19
+          ]
+        },
+        {
+          "id": 15,
+          "a": 9,
+          "b": 13,
+          "length": 2,
+          "conflicts": [
+            16
+          ]
+        },
+        {
+          "id": 16,
+          "a": 10,
+          "b": 11,
+          "length": 3,
+          "conflicts": [
+            14,
+            15
+          ]
+        },
+        {
+          "id": 17,
+          "a": 10,
+          "b": 12,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 18,
+          "a": 11,
+          "b": 14,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 19,
+          "a": 12,
+          "b": 13,
+          "length": 2,
+          "conflicts": [
+            14
+          ]
+        },
+        {
+          "id": 20,
+          "a": 13,
+          "b": 14,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 21,
+          "a": 14,
+          "b": 15,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 1,
+          "initialField": 2
+        },
+        {
+          "id": 2,
+          "length": 3,
+          "initialField": 16
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        16
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Deep End",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 11
+        },
+        {
+          "bridge": 0,
+          "anchor": 11,
+          "field": 7
+        },
+        {
+          "bridge": 1,
+          "anchor": 4,
+          "field": 17
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 11
+        },
+        {
+          "bridge": 1,
+          "anchor": 10,
+          "field": 10
+        },
+        {
+          "bridge": 2,
+          "anchor": 11,
+          "field": 12
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 5
+        },
+        {
+          "bridge": 2,
+          "anchor": 7,
+          "field": 3
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 10
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 8
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 6
+        },
+        {
+          "bridge": 1,
+          "anchor": 5,
+          "field": 9
+        },
+        {
+          "bridge": 0,
+          "anchor": 5,
+          "field": 15
+        },
+        {
+          "bridge": 1,
+          "anchor": 9,
+          "field": 13
+        },
+        {
+          "bridge": 0,
+          "anchor": 9,
+          "field": 4
+        },
+        {
+          "bridge": 2,
+          "anchor": 2,
+          "field": 14
+        }
+      ],
+      "referenceMoves": 16
+    },
+    {
+      "id": 14,
+      "name": "Staircase",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 1,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 2,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 2,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 3,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 4,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 4,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 13,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 14,
+          "x": 5,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 15,
+          "x": 6,
+          "y": 2,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 5,
+          "length": 2,
+          "conflicts": [
+            3
+          ]
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 10,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 2,
+          "conflicts": [
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 7,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 3,
+          "b": 9,
+          "length": 2,
+          "conflicts": [
+            8
+          ]
+        },
+        {
+          "id": 7,
+          "a": 4,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 5,
+          "b": 6,
+          "length": 2,
+          "conflicts": [
+            6
+          ]
+        },
+        {
+          "id": 9,
+          "a": 5,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 6,
+          "b": 12,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 11,
+          "a": 7,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 12,
+          "a": 7,
+          "b": 11,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 13,
+          "a": 8,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 14,
+          "a": 8,
+          "b": 15,
+          "length": 3,
+          "conflicts": [
+            18,
+            19
+          ]
+        },
+        {
+          "id": 15,
+          "a": 9,
+          "b": 14,
+          "length": 2,
+          "conflicts": [
+            18
+          ]
+        },
+        {
+          "id": 16,
+          "a": 10,
+          "b": 11,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 17,
+          "a": 10,
+          "b": 13,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 18,
+          "a": 11,
+          "b": 12,
+          "length": 3,
+          "conflicts": [
+            14,
+            15
+          ]
+        },
+        {
+          "id": 19,
+          "a": 13,
+          "b": 14,
+          "length": 3,
+          "conflicts": [
+            14
+          ]
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 1,
+          "initialField": 7
+        },
+        {
+          "id": 2,
+          "length": 3,
+          "initialField": 19
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        15
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Staircase",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 5,
+          "field": 8
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 9
+        },
+        {
+          "bridge": 1,
+          "anchor": 8,
+          "field": 11
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 12
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 16
+        },
+        {
+          "bridge": 1,
+          "anchor": 10,
+          "field": 17
+        },
+        {
+          "bridge": 2,
+          "anchor": 13,
+          "field": 2
+        },
+        {
+          "bridge": 1,
+          "anchor": 10,
+          "field": 16
+        },
+        {
+          "bridge": 2,
+          "anchor": 10,
+          "field": 18
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 12
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 11
+        },
+        {
+          "bridge": 1,
+          "anchor": 8,
+          "field": 9
+        },
+        {
+          "bridge": 1,
+          "anchor": 5,
+          "field": 7
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 10
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 12
+        },
+        {
+          "bridge": 0,
+          "anchor": 12,
+          "field": 4
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 16
+        },
+        {
+          "bridge": 2,
+          "anchor": 11,
+          "field": 2
+        },
+        {
+          "bridge": 1,
+          "anchor": 10,
+          "field": 17
+        },
+        {
+          "bridge": 2,
+          "anchor": 10,
+          "field": 19
+        },
+        {
+          "bridge": 1,
+          "anchor": 10,
+          "field": 16
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 12
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 1
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 3
+        },
+        {
+          "bridge": 1,
+          "anchor": 2,
+          "field": 5
+        },
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 6
+        },
+        {
+          "bridge": 1,
+          "anchor": 3,
+          "field": 13
+        },
+        {
+          "bridge": 0,
+          "anchor": 9,
+          "field": 15
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 14
+        }
+      ],
+      "referenceMoves": 29
+    },
+    {
+      "id": 15,
+      "name": "Six Squared",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 1,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 2,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 2,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 3,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 3,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 4,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 13,
+          "x": 4,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 14,
+          "x": 5,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 15,
+          "x": 5,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 16,
+          "x": 5,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 17,
+          "x": 6,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 18,
+          "x": 6,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 19,
+          "x": 6,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 20,
+          "x": 7,
+          "y": 0,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 6,
+          "length": 2,
+          "conflicts": [
+            5
+          ]
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 10,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 5,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 4,
+          "length": 2,
+          "conflicts": [
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "a": 3,
+          "b": 11,
+          "length": 3,
+          "conflicts": [
+            8,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "a": 4,
+          "b": 8,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 5,
+          "b": 6,
+          "length": 2,
+          "conflicts": [
+            6
+          ]
+        },
+        {
+          "id": 9,
+          "a": 5,
+          "b": 7,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 6,
+          "b": 12,
+          "length": 2,
+          "conflicts": [
+            11
+          ]
+        },
+        {
+          "id": 11,
+          "a": 7,
+          "b": 8,
+          "length": 3,
+          "conflicts": [
+            6,
+            10
+          ]
+        },
+        {
+          "id": 12,
+          "a": 7,
+          "b": 14,
+          "length": 2,
+          "conflicts": [
+            16
+          ]
+        },
+        {
+          "id": 13,
+          "a": 8,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 14,
+          "a": 8,
+          "b": 13,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 15,
+          "a": 9,
+          "b": 19,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 16,
+          "a": 10,
+          "b": 11,
+          "length": 2,
+          "conflicts": [
+            12
+          ]
+        },
+        {
+          "id": 17,
+          "a": 10,
+          "b": 17,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 18,
+          "a": 11,
+          "b": 12,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 19,
+          "a": 11,
+          "b": 15,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 20,
+          "a": 12,
+          "b": 13,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 21,
+          "a": 12,
+          "b": 18,
+          "length": 2,
+          "conflicts": [
+            24
+          ]
+        },
+        {
+          "id": 22,
+          "a": 13,
+          "b": 16,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 23,
+          "a": 14,
+          "b": 15,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 24,
+          "a": 15,
+          "b": 16,
+          "length": 2,
+          "conflicts": [
+            21
+          ]
+        },
+        {
+          "id": 25,
+          "a": 17,
+          "b": 18,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 26,
+          "a": 17,
+          "b": 20,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 27,
+          "a": 18,
+          "b": 19,
+          "length": 2,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 1,
+          "initialField": 14
+        },
+        {
+          "id": 2,
+          "length": 3,
+          "initialField": 15
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        20
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Six Squared",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 10
+        },
+        {
+          "bridge": 0,
+          "anchor": 12,
+          "field": 21
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 27
+        },
+        {
+          "bridge": 2,
+          "anchor": 19,
+          "field": 25
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 17
+        },
+        {
+          "bridge": 2,
+          "anchor": 17,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 16
+        },
+        {
+          "bridge": 2,
+          "anchor": 10,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 11,
+          "field": 5
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 7
+        },
+        {
+          "bridge": 1,
+          "anchor": 8,
+          "field": 13
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 5
+        },
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 16
+        },
+        {
+          "bridge": 2,
+          "anchor": 11,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 17
+        },
+        {
+          "bridge": 2,
+          "anchor": 10,
+          "field": 25
+        },
+        {
+          "bridge": 0,
+          "anchor": 17,
+          "field": 27
+        },
+        {
+          "bridge": 2,
+          "anchor": 18,
+          "field": 15
+        },
+        {
+          "bridge": 0,
+          "anchor": 19,
+          "field": 7
+        },
+        {
+          "bridge": 2,
+          "anchor": 9,
+          "field": 11
+        },
+        {
+          "bridge": 0,
+          "anchor": 8,
+          "field": 12
+        },
+        {
+          "bridge": 2,
+          "anchor": 8,
+          "field": 15
+        },
+        {
+          "bridge": 1,
+          "anchor": 8,
+          "field": 14
+        },
+        {
+          "bridge": 1,
+          "anchor": 13,
+          "field": 20
+        },
+        {
+          "bridge": 1,
+          "anchor": 12,
+          "field": 18
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 19
+        },
+        {
+          "bridge": 1,
+          "anchor": 15,
+          "field": 23
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 24
+        },
+        {
+          "bridge": 1,
+          "anchor": 15,
+          "field": 19
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 16
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 18
+        },
+        {
+          "bridge": 0,
+          "anchor": 11,
+          "field": 21
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 27
+        },
+        {
+          "bridge": 2,
+          "anchor": 19,
+          "field": 25
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 21
+        },
+        {
+          "bridge": 1,
+          "anchor": 12,
+          "field": 26
+        }
+      ],
+      "referenceMoves": 36
+    },
+    {
+      "id": 16,
+      "name": "Expressway",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 1,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 1,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 2,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 2,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 2,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 3,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 13,
+          "x": 3,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 14,
+          "x": 3,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 15,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 16,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 17,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 18,
+          "x": 5,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 19,
+          "x": 5,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 20,
+          "x": 5,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 21,
+          "x": 6,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 22,
+          "x": 6,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 23,
+          "x": 6,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 24,
+          "x": 7,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 25,
+          "x": 7,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 26,
+          "x": 7,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 27,
+          "x": 7,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 28,
+          "x": 8,
+          "y": 4,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 8,
+          "length": 2,
+          "conflicts": [
+            5
+          ]
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 10,
+          "length": 2,
+          "conflicts": [
+            10
+          ]
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 4,
+          "length": 3,
+          "conflicts": [
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "a": 3,
+          "b": 7,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 4,
+          "b": 5,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 4,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 9,
+          "a": 5,
+          "b": 14,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 6,
+          "b": 7,
+          "length": 2,
+          "conflicts": [
+            4
+          ]
+        },
+        {
+          "id": 11,
+          "a": 6,
+          "b": 15,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 12,
+          "a": 7,
+          "b": 8,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 13,
+          "a": 7,
+          "b": 11,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 14,
+          "a": 8,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 15,
+          "a": 8,
+          "b": 20,
+          "length": 3,
+          "conflicts": [
+            21
+          ]
+        },
+        {
+          "id": 16,
+          "a": 9,
+          "b": 13,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 17,
+          "a": 10,
+          "b": 11,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 18,
+          "a": 10,
+          "b": 18,
+          "length": 2,
+          "conflicts": [
+            25
+          ]
+        },
+        {
+          "id": 19,
+          "a": 11,
+          "b": 12,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 20,
+          "a": 11,
+          "b": 16,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 21,
+          "a": 12,
+          "b": 13,
+          "length": 2,
+          "conflicts": [
+            15
+          ]
+        },
+        {
+          "id": 22,
+          "a": 12,
+          "b": 19,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 23,
+          "a": 13,
+          "b": 14,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 24,
+          "a": 14,
+          "b": 23,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 25,
+          "a": 15,
+          "b": 16,
+          "length": 2,
+          "conflicts": [
+            18
+          ]
+        },
+        {
+          "id": 26,
+          "a": 15,
+          "b": 17,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 27,
+          "a": 16,
+          "b": 25,
+          "length": 3,
+          "conflicts": [
+            30,
+            35
+          ]
+        },
+        {
+          "id": 28,
+          "a": 17,
+          "b": 18,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 29,
+          "a": 17,
+          "b": 24,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 30,
+          "a": 18,
+          "b": 19,
+          "length": 2,
+          "conflicts": [
+            27
+          ]
+        },
+        {
+          "id": 31,
+          "a": 18,
+          "b": 21,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 32,
+          "a": 19,
+          "b": 20,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 33,
+          "a": 19,
+          "b": 22,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 34,
+          "a": 20,
+          "b": 28,
+          "length": 3,
+          "conflicts": [
+            36,
+            41
+          ]
+        },
+        {
+          "id": 35,
+          "a": 21,
+          "b": 22,
+          "length": 2,
+          "conflicts": [
+            27
+          ]
+        },
+        {
+          "id": 36,
+          "a": 22,
+          "b": 23,
+          "length": 3,
+          "conflicts": [
+            34
+          ]
+        },
+        {
+          "id": 37,
+          "a": 22,
+          "b": 26,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 38,
+          "a": 23,
+          "b": 27,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 39,
+          "a": 24,
+          "b": 25,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 40,
+          "a": 25,
+          "b": 26,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 41,
+          "a": 26,
+          "b": 27,
+          "length": 3,
+          "conflicts": [
+            34
+          ]
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 1,
+          "initialField": 20
+        },
+        {
+          "id": 2,
+          "length": 3,
+          "initialField": 27
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        28
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Expressway",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 8,
+          "field": 12
+        },
+        {
+          "bridge": 0,
+          "anchor": 7,
+          "field": 10
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 11
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 25
+        },
+        {
+          "bridge": 1,
+          "anchor": 16,
+          "field": 26
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 11
+        },
+        {
+          "bridge": 1,
+          "anchor": 15,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 10
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 13
+        },
+        {
+          "bridge": 0,
+          "anchor": 7,
+          "field": 12
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 20
+        },
+        {
+          "bridge": 1,
+          "anchor": 16,
+          "field": 40
+        },
+        {
+          "bridge": 2,
+          "anchor": 25,
+          "field": 41
+        },
+        {
+          "bridge": 1,
+          "anchor": 26,
+          "field": 38
+        },
+        {
+          "bridge": 2,
+          "anchor": 27,
+          "field": 24
+        },
+        {
+          "bridge": 1,
+          "anchor": 23,
+          "field": 23
+        },
+        {
+          "bridge": 1,
+          "anchor": 13,
+          "field": 16
+        },
+        {
+          "bridge": 1,
+          "anchor": 9,
+          "field": 14
+        },
+        {
+          "bridge": 1,
+          "anchor": 8,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 7,
+          "field": 10
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 11
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 26
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 29
+        },
+        {
+          "bridge": 1,
+          "anchor": 17,
+          "field": 28
+        },
+        {
+          "bridge": 0,
+          "anchor": 17,
+          "field": 30
+        },
+        {
+          "bridge": 1,
+          "anchor": 18,
+          "field": 32
+        },
+        {
+          "bridge": 0,
+          "anchor": 19,
+          "field": 22
+        },
+        {
+          "bridge": 1,
+          "anchor": 19,
+          "field": 19
+        },
+        {
+          "bridge": 0,
+          "anchor": 12,
+          "field": 21
+        },
+        {
+          "bridge": 1,
+          "anchor": 12,
+          "field": 23
+        },
+        {
+          "bridge": 0,
+          "anchor": 13,
+          "field": 9
+        },
+        {
+          "bridge": 1,
+          "anchor": 14,
+          "field": 7
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 5
+        },
+        {
+          "bridge": 1,
+          "anchor": 5,
+          "field": 23
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 21
+        },
+        {
+          "bridge": 1,
+          "anchor": 13,
+          "field": 19
+        },
+        {
+          "bridge": 0,
+          "anchor": 12,
+          "field": 22
+        },
+        {
+          "bridge": 1,
+          "anchor": 12,
+          "field": 32
+        },
+        {
+          "bridge": 0,
+          "anchor": 19,
+          "field": 30
+        },
+        {
+          "bridge": 1,
+          "anchor": 19,
+          "field": 28
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 29
+        },
+        {
+          "bridge": 1,
+          "anchor": 17,
+          "field": 26
+        },
+        {
+          "bridge": 0,
+          "anchor": 17,
+          "field": 11
+        },
+        {
+          "bridge": 1,
+          "anchor": 15,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 10
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 7,
+          "field": 12
+        },
+        {
+          "bridge": 2,
+          "anchor": 3,
+          "field": 15
+        },
+        {
+          "bridge": 2,
+          "anchor": 20,
+          "field": 34
+        }
+      ],
+      "referenceMoves": 50
+    },
+    {
+      "id": 17,
+      "name": "Box Step",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 2,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 2,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 3,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 3,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 3,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 3,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 13,
+          "x": 4,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 14,
+          "x": 4,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 15,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 16,
+          "x": 5,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 17,
+          "x": 5,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 18,
+          "x": 5,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 19,
+          "x": 5,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 20,
+          "x": 6,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 21,
+          "x": 7,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 22,
+          "x": 7,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 23,
+          "x": 7,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 24,
+          "x": 8,
+          "y": 2,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 10,
+          "length": 3,
+          "conflicts": [
+            3
+          ]
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 3,
+          "conflicts": [
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 8,
+          "length": 2,
+          "conflicts": [
+            8
+          ]
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 11,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 5,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 4,
+          "b": 15,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 5,
+          "b": 6,
+          "length": 3,
+          "conflicts": [
+            4
+          ]
+        },
+        {
+          "id": 9,
+          "a": 6,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 7,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 11,
+          "a": 7,
+          "b": 12,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 12,
+          "a": 8,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 13,
+          "a": 8,
+          "b": 17,
+          "length": 2,
+          "conflicts": [
+            19
+          ]
+        },
+        {
+          "id": 14,
+          "a": 9,
+          "b": 10,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 15,
+          "a": 9,
+          "b": 13,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 16,
+          "a": 10,
+          "b": 11,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 17,
+          "a": 10,
+          "b": 19,
+          "length": 2,
+          "conflicts": [
+            21
+          ]
+        },
+        {
+          "id": 18,
+          "a": 11,
+          "b": 14,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 19,
+          "a": 12,
+          "b": 13,
+          "length": 2,
+          "conflicts": [
+            13
+          ]
+        },
+        {
+          "id": 20,
+          "a": 12,
+          "b": 16,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 21,
+          "a": 13,
+          "b": 14,
+          "length": 2,
+          "conflicts": [
+            17
+          ]
+        },
+        {
+          "id": 22,
+          "a": 13,
+          "b": 18,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 23,
+          "a": 14,
+          "b": 23,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 24,
+          "a": 15,
+          "b": 16,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 25,
+          "a": 16,
+          "b": 17,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 26,
+          "a": 16,
+          "b": 24,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 27,
+          "a": 17,
+          "b": 18,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 28,
+          "a": 17,
+          "b": 21,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 29,
+          "a": 18,
+          "b": 19,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 30,
+          "a": 18,
+          "b": 20,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 31,
+          "a": 19,
+          "b": 22,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 32,
+          "a": 21,
+          "b": 22,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 33,
+          "a": 22,
+          "b": 23,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 3,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 1,
+          "initialField": 10
+        },
+        {
+          "id": 2,
+          "length": 2,
+          "initialField": 17
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        24
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Box Step",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 2,
+          "anchor": 19,
+          "field": 31
+        },
+        {
+          "bridge": 2,
+          "anchor": 22,
+          "field": 32
+        },
+        {
+          "bridge": 2,
+          "anchor": 21,
+          "field": 28
+        },
+        {
+          "bridge": 2,
+          "anchor": 17,
+          "field": 13
+        },
+        {
+          "bridge": 1,
+          "anchor": 8,
+          "field": 25
+        },
+        {
+          "bridge": 2,
+          "anchor": 17,
+          "field": 24
+        },
+        {
+          "bridge": 1,
+          "anchor": 16,
+          "field": 20
+        },
+        {
+          "bridge": 2,
+          "anchor": 16,
+          "field": 19
+        },
+        {
+          "bridge": 1,
+          "anchor": 12,
+          "field": 15
+        },
+        {
+          "bridge": 2,
+          "anchor": 13,
+          "field": 21
+        },
+        {
+          "bridge": 1,
+          "anchor": 13,
+          "field": 18
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 5
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 16
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 3
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 18
+        },
+        {
+          "bridge": 2,
+          "anchor": 11,
+          "field": 21
+        },
+        {
+          "bridge": 1,
+          "anchor": 14,
+          "field": 15
+        },
+        {
+          "bridge": 2,
+          "anchor": 13,
+          "field": 19
+        },
+        {
+          "bridge": 1,
+          "anchor": 13,
+          "field": 20
+        },
+        {
+          "bridge": 2,
+          "anchor": 12,
+          "field": 24
+        },
+        {
+          "bridge": 1,
+          "anchor": 16,
+          "field": 25
+        },
+        {
+          "bridge": 2,
+          "anchor": 16,
+          "field": 13
+        },
+        {
+          "bridge": 1,
+          "anchor": 17,
+          "field": 10
+        },
+        {
+          "bridge": 2,
+          "anchor": 8,
+          "field": 4
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 1
+        },
+        {
+          "bridge": 1,
+          "anchor": 8,
+          "field": 2
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 3
+        },
+        {
+          "bridge": 2,
+          "anchor": 2,
+          "field": 5
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 1
+        },
+        {
+          "bridge": 0,
+          "anchor": 1,
+          "field": 7
+        },
+        {
+          "bridge": 1,
+          "anchor": 4,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 8
+        },
+        {
+          "bridge": 1,
+          "anchor": 5,
+          "field": 9
+        },
+        {
+          "bridge": 1,
+          "anchor": 9,
+          "field": 14
+        },
+        {
+          "bridge": 1,
+          "anchor": 10,
+          "field": 16
+        },
+        {
+          "bridge": 1,
+          "anchor": 11,
+          "field": 18
+        },
+        {
+          "bridge": 2,
+          "anchor": 11,
+          "field": 21
+        },
+        {
+          "bridge": 1,
+          "anchor": 14,
+          "field": 15
+        },
+        {
+          "bridge": 2,
+          "anchor": 13,
+          "field": 19
+        },
+        {
+          "bridge": 1,
+          "anchor": 13,
+          "field": 20
+        },
+        {
+          "bridge": 2,
+          "anchor": 12,
+          "field": 24
+        },
+        {
+          "bridge": 1,
+          "anchor": 12,
+          "field": 11
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 10
+        },
+        {
+          "bridge": 1,
+          "anchor": 8,
+          "field": 12
+        },
+        {
+          "bridge": 1,
+          "anchor": 9,
+          "field": 9
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 5,
+          "field": 7
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 26
+        }
+      ],
+      "referenceMoves": 48
+    },
+    {
+      "id": 18,
+      "name": "Brute 66",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 1,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 2,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 2,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 2,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 2,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 3,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 3,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 13,
+          "x": 3,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 14,
+          "x": 4,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 15,
+          "x": 4,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 16,
+          "x": 4,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 17,
+          "x": 4,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 18,
+          "x": 5,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 19,
+          "x": 5,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 20,
+          "x": 5,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 21,
+          "x": 6,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 22,
+          "x": 6,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 23,
+          "x": 6,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 24,
+          "x": 6,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 25,
+          "x": 6,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 26,
+          "x": 7,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 27,
+          "x": 7,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 28,
+          "x": 7,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 29,
+          "x": 7,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 30,
+          "x": 7,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 31,
+          "x": 8,
+          "y": 1,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 7,
+          "length": 2,
+          "conflicts": [
+            3
+          ]
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 10,
+          "length": 2,
+          "conflicts": [
+            8
+          ]
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 2,
+          "conflicts": [
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 12,
+          "length": 2,
+          "conflicts": [
+            10
+          ]
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 6,
+          "a": 3,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 4,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 5,
+          "b": 6,
+          "length": 3,
+          "conflicts": [
+            2
+          ]
+        },
+        {
+          "id": 9,
+          "a": 5,
+          "b": 14,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 6,
+          "b": 7,
+          "length": 2,
+          "conflicts": [
+            4
+          ]
+        },
+        {
+          "id": 11,
+          "a": 6,
+          "b": 15,
+          "length": 2,
+          "conflicts": [
+            19
+          ]
+        },
+        {
+          "id": 12,
+          "a": 7,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 13,
+          "a": 7,
+          "b": 20,
+          "length": 3,
+          "conflicts": [
+            21,
+            28
+          ]
+        },
+        {
+          "id": 14,
+          "a": 8,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 15,
+          "a": 8,
+          "b": 17,
+          "length": 2,
+          "conflicts": [
+            21
+          ]
+        },
+        {
+          "id": 16,
+          "a": 9,
+          "b": 13,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 17,
+          "a": 10,
+          "b": 11,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 18,
+          "a": 10,
+          "b": 21,
+          "length": 3,
+          "conflicts": [
+            24
+          ]
+        },
+        {
+          "id": 19,
+          "a": 11,
+          "b": 12,
+          "length": 2,
+          "conflicts": [
+            11
+          ]
+        },
+        {
+          "id": 20,
+          "a": 11,
+          "b": 18,
+          "length": 2,
+          "conflicts": [
+            24
+          ]
+        },
+        {
+          "id": 21,
+          "a": 12,
+          "b": 13,
+          "length": 3,
+          "conflicts": [
+            13,
+            15
+          ]
+        },
+        {
+          "id": 22,
+          "a": 12,
+          "b": 16,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 23,
+          "a": 13,
+          "b": 25,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 24,
+          "a": 14,
+          "b": 15,
+          "length": 3,
+          "conflicts": [
+            18,
+            20
+          ]
+        },
+        {
+          "id": 25,
+          "a": 14,
+          "b": 26,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 26,
+          "a": 15,
+          "b": 16,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 27,
+          "a": 15,
+          "b": 23,
+          "length": 2,
+          "conflicts": [
+            31
+          ]
+        },
+        {
+          "id": 28,
+          "a": 16,
+          "b": 17,
+          "length": 2,
+          "conflicts": [
+            13
+          ]
+        },
+        {
+          "id": 29,
+          "a": 16,
+          "b": 19,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 30,
+          "a": 17,
+          "b": 24,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 31,
+          "a": 18,
+          "b": 19,
+          "length": 2,
+          "conflicts": [
+            27
+          ]
+        },
+        {
+          "id": 32,
+          "a": 18,
+          "b": 22,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 33,
+          "a": 19,
+          "b": 20,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 34,
+          "a": 19,
+          "b": 28,
+          "length": 2,
+          "conflicts": [
+            39
+          ]
+        },
+        {
+          "id": 35,
+          "a": 21,
+          "b": 22,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 36,
+          "a": 21,
+          "b": 31,
+          "length": 2,
+          "conflicts": [
+            43
+          ]
+        },
+        {
+          "id": 37,
+          "a": 22,
+          "b": 23,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 38,
+          "a": 22,
+          "b": 27,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 39,
+          "a": 23,
+          "b": 24,
+          "length": 3,
+          "conflicts": [
+            34
+          ]
+        },
+        {
+          "id": 40,
+          "a": 24,
+          "b": 25,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 41,
+          "a": 24,
+          "b": 29,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 42,
+          "a": 25,
+          "b": 30,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 43,
+          "a": 26,
+          "b": 27,
+          "length": 2,
+          "conflicts": [
+            36
+          ]
+        },
+        {
+          "id": 44,
+          "a": 27,
+          "b": 28,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 45,
+          "a": 28,
+          "b": 29,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 46,
+          "a": 29,
+          "b": 30,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 1,
+          "initialField": 5
+        },
+        {
+          "id": 2,
+          "length": 3,
+          "initialField": 39
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        31
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Brute 66",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 7,
+          "field": 10
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 11
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 27
+        },
+        {
+          "bridge": 2,
+          "anchor": 23,
+          "field": 24
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 9
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 25
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 43
+        },
+        {
+          "bridge": 0,
+          "anchor": 27,
+          "field": 44
+        },
+        {
+          "bridge": 0,
+          "anchor": 28,
+          "field": 34
+        },
+        {
+          "bridge": 0,
+          "anchor": 19,
+          "field": 31
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 20
+        },
+        {
+          "bridge": 0,
+          "anchor": 11,
+          "field": 19
+        },
+        {
+          "bridge": 0,
+          "anchor": 12,
+          "field": 4
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 3
+        },
+        {
+          "bridge": 1,
+          "anchor": 3,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 2,
+          "field": 4
+        },
+        {
+          "bridge": 0,
+          "anchor": 12,
+          "field": 19
+        },
+        {
+          "bridge": 0,
+          "anchor": 11,
+          "field": 20
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 31
+        },
+        {
+          "bridge": 0,
+          "anchor": 19,
+          "field": 34
+        },
+        {
+          "bridge": 0,
+          "anchor": 28,
+          "field": 44
+        },
+        {
+          "bridge": 0,
+          "anchor": 27,
+          "field": 43
+        },
+        {
+          "bridge": 0,
+          "anchor": 26,
+          "field": 9
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 24
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 27
+        },
+        {
+          "bridge": 2,
+          "anchor": 15,
+          "field": 39
+        },
+        {
+          "bridge": 0,
+          "anchor": 23,
+          "field": 30
+        },
+        {
+          "bridge": 0,
+          "anchor": 17,
+          "field": 15
+        },
+        {
+          "bridge": 1,
+          "anchor": 8,
+          "field": 12
+        },
+        {
+          "bridge": 0,
+          "anchor": 17,
+          "field": 30
+        },
+        {
+          "bridge": 0,
+          "anchor": 24,
+          "field": 27
+        },
+        {
+          "bridge": 2,
+          "anchor": 23,
+          "field": 24
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 9
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 8
+        },
+        {
+          "bridge": 0,
+          "anchor": 5,
+          "field": 10
+        },
+        {
+          "bridge": 2,
+          "anchor": 6,
+          "field": 13
+        },
+        {
+          "bridge": 1,
+          "anchor": 7,
+          "field": 33
+        },
+        {
+          "bridge": 2,
+          "anchor": 7,
+          "field": 8
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 9
+        },
+        {
+          "bridge": 2,
+          "anchor": 5,
+          "field": 25
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 43
+        },
+        {
+          "bridge": 0,
+          "anchor": 27,
+          "field": 44
+        },
+        {
+          "bridge": 0,
+          "anchor": 28,
+          "field": 34
+        },
+        {
+          "bridge": 1,
+          "anchor": 19,
+          "field": 29
+        },
+        {
+          "bridge": 0,
+          "anchor": 28,
+          "field": 44
+        },
+        {
+          "bridge": 0,
+          "anchor": 27,
+          "field": 43
+        },
+        {
+          "bridge": 0,
+          "anchor": 26,
+          "field": 9
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 24
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 27
+        },
+        {
+          "bridge": 2,
+          "anchor": 15,
+          "field": 39
+        },
+        {
+          "bridge": 0,
+          "anchor": 23,
+          "field": 30
+        },
+        {
+          "bridge": 0,
+          "anchor": 17,
+          "field": 28
+        },
+        {
+          "bridge": 1,
+          "anchor": 16,
+          "field": 26
+        },
+        {
+          "bridge": 0,
+          "anchor": 16,
+          "field": 27
+        },
+        {
+          "bridge": 1,
+          "anchor": 15,
+          "field": 40
+        },
+        {
+          "bridge": 2,
+          "anchor": 24,
+          "field": 23
+        },
+        {
+          "bridge": 1,
+          "anchor": 25,
+          "field": 16
+        },
+        {
+          "bridge": 2,
+          "anchor": 13,
+          "field": 21
+        },
+        {
+          "bridge": 1,
+          "anchor": 13,
+          "field": 22
+        },
+        {
+          "bridge": 1,
+          "anchor": 16,
+          "field": 26
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 28
+        },
+        {
+          "bridge": 1,
+          "anchor": 16,
+          "field": 22
+        },
+        {
+          "bridge": 0,
+          "anchor": 16,
+          "field": 19
+        },
+        {
+          "bridge": 1,
+          "anchor": 12,
+          "field": 17
+        },
+        {
+          "bridge": 2,
+          "anchor": 12,
+          "field": 18
+        },
+        {
+          "bridge": 0,
+          "anchor": 11,
+          "field": 36
+        }
+      ],
+      "referenceMoves": 66
+    },
+    {
+      "id": 19,
+      "name": "Junior",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 1,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 3,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 3,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 4,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 4,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 5,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 13,
+          "x": 5,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 14,
+          "x": 6,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 15,
+          "x": 6,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 16,
+          "x": 6,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 17,
+          "x": 6,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 18,
+          "x": 6,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 19,
+          "x": 7,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 20,
+          "x": 7,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 21,
+          "x": 7,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 22,
+          "x": 8,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 23,
+          "x": 8,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 24,
+          "x": 8,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 25,
+          "x": 9,
+          "y": 2,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 2,
+          "b": 3,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 12,
+          "length": 4,
+          "conflicts": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": 4,
+          "a": 3,
+          "b": 4,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 13,
+          "length": 4,
+          "conflicts": [
+            9,
+            14
+          ]
+        },
+        {
+          "id": 6,
+          "a": 4,
+          "b": 7,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 7,
+          "a": 5,
+          "b": 6,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 5,
+          "b": 11,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 9,
+          "a": 6,
+          "b": 7,
+          "length": 5,
+          "conflicts": [
+            3,
+            5
+          ]
+        },
+        {
+          "id": 10,
+          "a": 6,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 11,
+          "a": 7,
+          "b": 10,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 12,
+          "a": 8,
+          "b": 9,
+          "length": 3,
+          "conflicts": [
+            3
+          ]
+        },
+        {
+          "id": 13,
+          "a": 8,
+          "b": 15,
+          "length": 2,
+          "conflicts": [
+            17
+          ]
+        },
+        {
+          "id": 14,
+          "a": 9,
+          "b": 10,
+          "length": 2,
+          "conflicts": [
+            5
+          ]
+        },
+        {
+          "id": 15,
+          "a": 9,
+          "b": 20,
+          "length": 3,
+          "conflicts": [
+            19,
+            26
+          ]
+        },
+        {
+          "id": 16,
+          "a": 10,
+          "b": 18,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 17,
+          "a": 11,
+          "b": 12,
+          "length": 4,
+          "conflicts": [
+            13
+          ]
+        },
+        {
+          "id": 18,
+          "a": 11,
+          "b": 14,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 19,
+          "a": 12,
+          "b": 13,
+          "length": 2,
+          "conflicts": [
+            15
+          ]
+        },
+        {
+          "id": 20,
+          "a": 12,
+          "b": 23,
+          "length": 3,
+          "conflicts": [
+            26,
+            29
+          ]
+        },
+        {
+          "id": 21,
+          "a": 13,
+          "b": 17,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 22,
+          "a": 14,
+          "b": 15,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 23,
+          "a": 14,
+          "b": 19,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 24,
+          "a": 15,
+          "b": 16,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 25,
+          "a": 15,
+          "b": 25,
+          "length": 3,
+          "conflicts": [
+            29,
+            33
+          ]
+        },
+        {
+          "id": 26,
+          "a": 16,
+          "b": 17,
+          "length": 3,
+          "conflicts": [
+            15,
+            20
+          ]
+        },
+        {
+          "id": 27,
+          "a": 17,
+          "b": 18,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 28,
+          "a": 18,
+          "b": 21,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 29,
+          "a": 19,
+          "b": 20,
+          "length": 5,
+          "conflicts": [
+            20,
+            25
+          ]
+        },
+        {
+          "id": 30,
+          "a": 19,
+          "b": 22,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 31,
+          "a": 20,
+          "b": 21,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 32,
+          "a": 21,
+          "b": 24,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 33,
+          "a": 22,
+          "b": 23,
+          "length": 4,
+          "conflicts": [
+            25
+          ]
+        },
+        {
+          "id": 34,
+          "a": 23,
+          "b": 24,
+          "length": 3,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 1,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 3,
+          "initialField": 1
+        },
+        {
+          "id": 2,
+          "length": 2,
+          "initialField": 2
+        },
+        {
+          "id": 3,
+          "length": 4,
+          "initialField": 17
+        },
+        {
+          "id": 4,
+          "length": 5,
+          "initialField": 29
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        25
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Junior",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 4
+        },
+        {
+          "bridge": 2,
+          "anchor": 3,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 11
+        },
+        {
+          "bridge": 2,
+          "anchor": 7,
+          "field": 16
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 28
+        },
+        {
+          "bridge": 2,
+          "anchor": 18,
+          "field": 31
+        },
+        {
+          "bridge": 0,
+          "anchor": 21,
+          "field": 23
+        },
+        {
+          "bridge": 2,
+          "anchor": 20,
+          "field": 22
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 18
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 19
+        },
+        {
+          "bridge": 0,
+          "anchor": 11,
+          "field": 21
+        },
+        {
+          "bridge": 3,
+          "anchor": 12,
+          "field": 3
+        },
+        {
+          "bridge": 1,
+          "anchor": 2,
+          "field": 26
+        },
+        {
+          "bridge": 3,
+          "anchor": 12,
+          "field": 5
+        },
+        {
+          "bridge": 0,
+          "anchor": 13,
+          "field": 4
+        },
+        {
+          "bridge": 2,
+          "anchor": 13,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 4,
+          "field": 11
+        },
+        {
+          "bridge": 2,
+          "anchor": 7,
+          "field": 16
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 28
+        },
+        {
+          "bridge": 2,
+          "anchor": 18,
+          "field": 31
+        },
+        {
+          "bridge": 0,
+          "anchor": 21,
+          "field": 23
+        },
+        {
+          "bridge": 2,
+          "anchor": 20,
+          "field": 22
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 24
+        },
+        {
+          "bridge": 2,
+          "anchor": 15,
+          "field": 13
+        },
+        {
+          "bridge": 1,
+          "anchor": 16,
+          "field": 12
+        },
+        {
+          "bridge": 2,
+          "anchor": 15,
+          "field": 22
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 23
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 31
+        },
+        {
+          "bridge": 0,
+          "anchor": 19,
+          "field": 28
+        },
+        {
+          "bridge": 2,
+          "anchor": 21,
+          "field": 16
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 11
+        },
+        {
+          "bridge": 2,
+          "anchor": 10,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 7,
+          "field": 4
+        },
+        {
+          "bridge": 2,
+          "anchor": 4,
+          "field": 19
+        },
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 21
+        },
+        {
+          "bridge": 3,
+          "anchor": 13,
+          "field": 17
+        },
+        {
+          "bridge": 0,
+          "anchor": 13,
+          "field": 18
+        },
+        {
+          "bridge": 2,
+          "anchor": 12,
+          "field": 22
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 23
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 31
+        },
+        {
+          "bridge": 0,
+          "anchor": 19,
+          "field": 28
+        },
+        {
+          "bridge": 2,
+          "anchor": 21,
+          "field": 16
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 11
+        },
+        {
+          "bridge": 2,
+          "anchor": 10,
+          "field": 14
+        },
+        {
+          "bridge": 1,
+          "anchor": 9,
+          "field": 15
+        },
+        {
+          "bridge": 4,
+          "anchor": 20,
+          "field": 9
+        },
+        {
+          "bridge": 2,
+          "anchor": 10,
+          "field": 16
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 28
+        },
+        {
+          "bridge": 2,
+          "anchor": 18,
+          "field": 31
+        },
+        {
+          "bridge": 0,
+          "anchor": 21,
+          "field": 32
+        },
+        {
+          "bridge": 1,
+          "anchor": 20,
+          "field": 34
+        },
+        {
+          "bridge": 1,
+          "anchor": 23,
+          "field": 20
+        },
+        {
+          "bridge": 3,
+          "anchor": 12,
+          "field": 33
+        },
+        {
+          "bridge": 1,
+          "anchor": 23,
+          "field": 34
+        },
+        {
+          "bridge": 0,
+          "anchor": 21,
+          "field": 28
+        },
+        {
+          "bridge": 2,
+          "anchor": 21,
+          "field": 16
+        },
+        {
+          "bridge": 0,
+          "anchor": 18,
+          "field": 11
+        },
+        {
+          "bridge": 2,
+          "anchor": 10,
+          "field": 6
+        },
+        {
+          "bridge": 0,
+          "anchor": 7,
+          "field": 10
+        },
+        {
+          "bridge": 2,
+          "anchor": 7,
+          "field": 13
+        },
+        {
+          "bridge": 0,
+          "anchor": 8,
+          "field": 24
+        },
+        {
+          "bridge": 2,
+          "anchor": 15,
+          "field": 22
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 18
+        },
+        {
+          "bridge": 2,
+          "anchor": 14,
+          "field": 8
+        },
+        {
+          "bridge": 0,
+          "anchor": 14,
+          "field": 23
+        },
+        {
+          "bridge": 0,
+          "anchor": 19,
+          "field": 30
+        },
+        {
+          "bridge": 1,
+          "anchor": 23,
+          "field": 20
+        },
+        {
+          "bridge": 3,
+          "anchor": 23,
+          "field": 17
+        },
+        {
+          "bridge": 2,
+          "anchor": 11,
+          "field": 19
+        },
+        {
+          "bridge": 3,
+          "anchor": 12,
+          "field": 33
+        },
+        {
+          "bridge": 0,
+          "anchor": 22,
+          "field": 21
+        },
+        {
+          "bridge": 3,
+          "anchor": 23,
+          "field": 17
+        },
+        {
+          "bridge": 0,
+          "anchor": 13,
+          "field": 18
+        },
+        {
+          "bridge": 2,
+          "anchor": 12,
+          "field": 22
+        },
+        {
+          "bridge": 1,
+          "anchor": 12,
+          "field": 25
+        }
+      ],
+      "referenceMoves": 75
+    },
+    {
+      "id": 20,
+      "name": "Smash Hit",
+      "instruction": "Move the light through connected stones. Carry bridges to matching gaps and reach the flower.",
+      "nodes": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 1,
+          "x": 1,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 2,
+          "x": 1,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 3,
+          "x": 1,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 4,
+          "x": 1,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 5,
+          "x": 2,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 6,
+          "x": 2,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 7,
+          "x": 2,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 8,
+          "x": 2,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 9,
+          "x": 2,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 10,
+          "x": 3,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 11,
+          "x": 3,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 12,
+          "x": 3,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 13,
+          "x": 3,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 14,
+          "x": 4,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 15,
+          "x": 4,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 16,
+          "x": 4,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 17,
+          "x": 5,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 18,
+          "x": 5,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 19,
+          "x": 5,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 20,
+          "x": 5,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 21,
+          "x": 6,
+          "y": 0,
+          "goal": false
+        },
+        {
+          "id": 22,
+          "x": 6,
+          "y": 3,
+          "goal": false
+        },
+        {
+          "id": 23,
+          "x": 6,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 24,
+          "x": 6,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 25,
+          "x": 7,
+          "y": 2,
+          "goal": false
+        },
+        {
+          "id": 26,
+          "x": 7,
+          "y": 5,
+          "goal": false
+        },
+        {
+          "id": 27,
+          "x": 7,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 28,
+          "x": 8,
+          "y": 1,
+          "goal": false
+        },
+        {
+          "id": 29,
+          "x": 8,
+          "y": 4,
+          "goal": false
+        },
+        {
+          "id": 30,
+          "x": 8,
+          "y": 6,
+          "goal": false
+        },
+        {
+          "id": 31,
+          "x": 8,
+          "y": 7,
+          "goal": false
+        },
+        {
+          "id": 32,
+          "x": 9,
+          "y": 2,
+          "goal": true
+        }
+      ],
+      "fields": [
+        {
+          "id": 0,
+          "a": 0,
+          "b": 7,
+          "length": 2,
+          "conflicts": [
+            5
+          ]
+        },
+        {
+          "id": 1,
+          "a": 1,
+          "b": 2,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 2,
+          "a": 1,
+          "b": 18,
+          "length": 4,
+          "conflicts": [
+            8,
+            17
+          ]
+        },
+        {
+          "id": 3,
+          "a": 2,
+          "b": 3,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 4,
+          "a": 2,
+          "b": 6,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 5,
+          "a": 3,
+          "b": 4,
+          "length": 3,
+          "conflicts": [
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "a": 3,
+          "b": 12,
+          "length": 2,
+          "conflicts": [
+            10
+          ]
+        },
+        {
+          "id": 7,
+          "a": 4,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 8,
+          "a": 5,
+          "b": 6,
+          "length": 3,
+          "conflicts": [
+            2
+          ]
+        },
+        {
+          "id": 9,
+          "a": 5,
+          "b": 10,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 10,
+          "a": 6,
+          "b": 7,
+          "length": 2,
+          "conflicts": [
+            6
+          ]
+        },
+        {
+          "id": 11,
+          "a": 6,
+          "b": 15,
+          "length": 2,
+          "conflicts": [
+            19
+          ]
+        },
+        {
+          "id": 12,
+          "a": 7,
+          "b": 8,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 13,
+          "a": 7,
+          "b": 20,
+          "length": 3,
+          "conflicts": [
+            21,
+            26
+          ]
+        },
+        {
+          "id": 14,
+          "a": 8,
+          "b": 9,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 15,
+          "a": 8,
+          "b": 13,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 16,
+          "a": 9,
+          "b": 16,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 17,
+          "a": 10,
+          "b": 11,
+          "length": 2,
+          "conflicts": [
+            2
+          ]
+        },
+        {
+          "id": 18,
+          "a": 10,
+          "b": 17,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 19,
+          "a": 11,
+          "b": 12,
+          "length": 2,
+          "conflicts": [
+            11
+          ]
+        },
+        {
+          "id": 20,
+          "a": 11,
+          "b": 14,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 21,
+          "a": 12,
+          "b": 13,
+          "length": 2,
+          "conflicts": [
+            13
+          ]
+        },
+        {
+          "id": 22,
+          "a": 12,
+          "b": 23,
+          "length": 3,
+          "conflicts": [
+            26,
+            33
+          ]
+        },
+        {
+          "id": 23,
+          "a": 13,
+          "b": 30,
+          "length": 5,
+          "conflicts": [
+            26,
+            43
+          ]
+        },
+        {
+          "id": 24,
+          "a": 14,
+          "b": 15,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 25,
+          "a": 14,
+          "b": 19,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 26,
+          "a": 15,
+          "b": 16,
+          "length": 4,
+          "conflicts": [
+            13,
+            22,
+            23
+          ]
+        },
+        {
+          "id": 27,
+          "a": 15,
+          "b": 22,
+          "length": 2,
+          "conflicts": [
+            33
+          ]
+        },
+        {
+          "id": 28,
+          "a": 16,
+          "b": 27,
+          "length": 3,
+          "conflicts": []
+        },
+        {
+          "id": 29,
+          "a": 17,
+          "b": 18,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 30,
+          "a": 17,
+          "b": 21,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 31,
+          "a": 18,
+          "b": 19,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 32,
+          "a": 18,
+          "b": 28,
+          "length": 3,
+          "conflicts": [
+            36
+          ]
+        },
+        {
+          "id": 33,
+          "a": 19,
+          "b": 20,
+          "length": 3,
+          "conflicts": [
+            22,
+            27
+          ]
+        },
+        {
+          "id": 34,
+          "a": 19,
+          "b": 25,
+          "length": 2,
+          "conflicts": [
+            36
+          ]
+        },
+        {
+          "id": 35,
+          "a": 20,
+          "b": 24,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 36,
+          "a": 21,
+          "b": 22,
+          "length": 3,
+          "conflicts": [
+            32,
+            34
+          ]
+        },
+        {
+          "id": 37,
+          "a": 22,
+          "b": 23,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 38,
+          "a": 23,
+          "b": 24,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 39,
+          "a": 23,
+          "b": 29,
+          "length": 2,
+          "conflicts": [
+            41
+          ]
+        },
+        {
+          "id": 40,
+          "a": 24,
+          "b": 26,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 41,
+          "a": 25,
+          "b": 26,
+          "length": 3,
+          "conflicts": [
+            39
+          ]
+        },
+        {
+          "id": 42,
+          "a": 25,
+          "b": 32,
+          "length": 2,
+          "conflicts": [
+            45
+          ]
+        },
+        {
+          "id": 43,
+          "a": 26,
+          "b": 27,
+          "length": 2,
+          "conflicts": [
+            23
+          ]
+        },
+        {
+          "id": 44,
+          "a": 27,
+          "b": 31,
+          "length": 1,
+          "conflicts": []
+        },
+        {
+          "id": 45,
+          "a": 28,
+          "b": 29,
+          "length": 3,
+          "conflicts": [
+            42
+          ]
+        },
+        {
+          "id": 46,
+          "a": 29,
+          "b": 30,
+          "length": 2,
+          "conflicts": []
+        },
+        {
+          "id": 47,
+          "a": 30,
+          "b": 31,
+          "length": 1,
+          "conflicts": []
+        }
+      ],
+      "bridges": [
+        {
+          "id": 0,
+          "length": 2,
+          "initialField": 0
+        },
+        {
+          "id": 1,
+          "length": 3,
+          "initialField": 8
+        },
+        {
+          "id": 2,
+          "length": 1,
+          "initialField": 37
+        }
+      ],
+      "startNode": 0,
+      "goalNodes": [
+        32
+      ],
+      "reference": {
+        "project": "Hyperparticle/nodulus",
+        "level": "Smash Hit",
+        "license": "MIT"
+      },
+      "solution": [
+        {
+          "bridge": 0,
+          "anchor": 7,
+          "field": 10
+        },
+        {
+          "bridge": 1,
+          "anchor": 6,
+          "field": 13
+        },
+        {
+          "bridge": 0,
+          "anchor": 6,
+          "field": 11
+        },
+        {
+          "bridge": 0,
+          "anchor": 15,
+          "field": 27
+        },
+        {
+          "bridge": 0,
+          "anchor": 22,
+          "field": 39
+        },
+        {
+          "bridge": 2,
+          "anchor": 23,
+          "field": 38
+        },
+        {
+          "bridge": 2,
+          "anchor": 24,
+          "field": 35
+        },
+        {
+          "bridge": 1,
+          "anchor": 20,
+          "field": 33
+        },
+        {
+          "bridge": 2,
+          "anchor": 20,
+          "field": 31
+        },
+        {
+          "bridge": 1,
+          "anchor": 19,
+          "field": 32
+        },
+        {
+          "bridge": 2,
+          "anchor": 18,
+          "field": 29
+        },
+        {
+          "bridge": 1,
+          "anchor": 28,
+          "field": 45
+        },
+        {
+          "bridge": 1,
+          "anchor": 29,
+          "field": 22
+        },
+        {
+          "bridge": 0,
+          "anchor": 23,
+          "field": 19
+        },
+        {
+          "bridge": 0,
+          "anchor": 11,
+          "field": 17
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 18
+        },
+        {
+          "bridge": 2,
+          "anchor": 17,
+          "field": 9
+        },
+        {
+          "bridge": 0,
+          "anchor": 10,
+          "field": 17
+        },
+        {
+          "bridge": 2,
+          "anchor": 10,
+          "field": 20
+        },
+        {
+          "bridge": 0,
+          "anchor": 11,
+          "field": 19
+        },
+        {
+          "bridge": 2,
+          "anchor": 11,
+          "field": 37
+        },
+        {
+          "bridge": 0,
+          "anchor": 12,
+          "field": 6
+        },
+        {
+          "bridge": 2,
+          "anchor": 23,
+          "field": 3
+        },
+        {
+          "bridge": 1,
+          "anchor": 12,
+          "field": 5
+        },
+        {
+          "bridge": 2,
+          "anchor": 3,
+          "field": 7
+        },
+        {
+          "bridge": 0,
+          "anchor": 3,
+          "field": 16
+        },
+        {
+          "bridge": 1,
+          "anchor": 4,
+          "field": 28
+        },
+        {
+          "bridge": 0,
+          "anchor": 16,
+          "field": 43
+        },
+        {
+          "bridge": 1,
+          "anchor": 27,
+          "field": 41
+        },
+        {
+          "bridge": 0,
+          "anchor": 26,
+          "field": 42
+        }
+      ],
+      "referenceMoves": 30
+    }
+  ]
+}

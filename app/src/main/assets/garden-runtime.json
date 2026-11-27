@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "bundleFile": "GlowGarden.bundle",
+  "runtimeSceneKey": "Scenes/GlowGarden",
+  "correctStoneMaterial": true,
+  "manifestScopePath": "Root",
+  "stoneInsetPath": "Root/Tray/GardenTray/Geometry/Tray/StoneInset",
+  "topLevelNames": [
+    "Tray",
+    "PerimeterBeds",
+    "Vegetation",
+    "Pots",
+    "Pebbles",
+    "Flowers",
+    "Lighting",
+    "GardenDirect_wood",
+    "GardenDirect_stone",
+    "GardenDirect_fern",
+    "GardenDirect_young",
+    "GardenDirect_leaf",
+    "GardenContinuousSoil_R3",
+    "GardenSoftWood_R3"
+  ]
+}

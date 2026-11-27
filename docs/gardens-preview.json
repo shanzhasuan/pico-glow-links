@@ -1,0 +1,2733 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "id": 1,
+      "name": "First light",
+      "size": 3,
+      "instruction": "Select the middle node to turn it clockwise. Let the light reach the flower.",
+      "cells": [
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 1
+    },
+    {
+      "id": 2,
+      "name": "A gentle turn",
+      "size": 3,
+      "instruction": "An elbow changes the direction of light. Match both ends of a connection.",
+      "cells": [
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 4
+    },
+    {
+      "id": 3,
+      "name": "Morning dew",
+      "size": 3,
+      "instruction": "Follow the path from the glowing source to the flower.",
+      "cells": [
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 6
+    },
+    {
+      "id": 4,
+      "name": "Take your time",
+      "size": 3,
+      "instruction": "There is no timer. Undo reverses your last turn; reset starts this garden again.",
+      "cells": [
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 2
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        }
+      ],
+      "referenceMoves": 6
+    },
+    {
+      "id": 5,
+      "name": "Stone path",
+      "size": 4,
+      "instruction": "Some nodes lead nowhere. Look for a connected route.",
+      "cells": [
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 7
+    },
+    {
+      "id": 6,
+      "name": "Quiet corner",
+      "size": 4,
+      "instruction": "A connection carries light only when both neighboring ports meet.",
+      "cells": [
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 13
+    },
+    {
+      "id": 7,
+      "name": "Garden gate",
+      "size": 4,
+      "instruction": "Nodes with a lock stay in place. Work around their connections.",
+      "cells": [
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 3
+    },
+    {
+      "id": 8,
+      "name": "Follow the glow",
+      "size": 4,
+      "instruction": "A hint highlights a useful node. Turn it and watch the light change.",
+      "cells": [
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 8
+    },
+    {
+      "id": 9,
+      "name": "Two blossoms",
+      "size": 4,
+      "instruction": "Branching nodes can feed more than one flower. Light every flower to finish.",
+      "cells": [
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 10
+    },
+    {
+      "id": 10,
+      "name": "Twin paths",
+      "size": 4,
+      "instruction": "Both flowers share one source. Keep the branching connection intact.",
+      "cells": [
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 12
+    },
+    {
+      "id": 11,
+      "name": "Golden hour",
+      "size": 4,
+      "instruction": "Follow each branch before deciding which node to turn.",
+      "cells": [
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 3,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 2
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 10
+    },
+    {
+      "id": 12,
+      "name": "Fern crossing",
+      "size": 4,
+      "instruction": "The shortest-looking route may not be the route that reaches both flowers.",
+      "cells": [
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 9
+    },
+    {
+      "id": 13,
+      "name": "Pebble border",
+      "size": 5,
+      "instruction": "Stone cells do not carry light. Find a route around them.",
+      "cells": [
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 11
+    },
+    {
+      "id": 14,
+      "name": "Hidden spring",
+      "size": 5,
+      "instruction": "Notice the fixed anchors before changing the branches.",
+      "cells": [
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 13
+    },
+    {
+      "id": 15,
+      "name": "Moss and marble",
+      "size": 5,
+      "instruction": "Build a continuous path, one calm turn at a time.",
+      "cells": [
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 18
+    },
+    {
+      "id": 16,
+      "name": "Three wishes",
+      "size": 5,
+      "instruction": "Three flowers are waiting. Each needs a connected path to the source.",
+      "cells": [
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 3,
+          "solution": 2
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        }
+      ],
+      "referenceMoves": 17
+    },
+    {
+      "id": 17,
+      "name": "Orchard lights",
+      "size": 5,
+      "instruction": "Plan the branches together. A turn can help one path and change another.",
+      "cells": [
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "empty",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        }
+      ],
+      "referenceMoves": 20
+    },
+    {
+      "id": 18,
+      "name": "Little sanctuary",
+      "size": 5,
+      "instruction": "Four flowers share this garden. Take a hint whenever you want.",
+      "cells": [
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        }
+      ],
+      "referenceMoves": 18
+    },
+    {
+      "id": 19,
+      "name": "After the rain",
+      "size": 5,
+      "instruction": "Use the locked connections as guides, then join the remaining paths.",
+      "cells": [
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        }
+      ],
+      "referenceMoves": 24
+    },
+    {
+      "id": 20,
+      "name": "A garden in bloom",
+      "size": 5,
+      "instruction": "Bring light to the whole garden. You can replay any garden from the level menu.",
+      "cells": [
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 1,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 0,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 1,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 3,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 2,
+          "solution": 1
+        },
+        {
+          "kind": "relay",
+          "ports": 7,
+          "fixed": false,
+          "start": 3,
+          "solution": 2
+        },
+        {
+          "kind": "flower",
+          "ports": 1,
+          "fixed": true,
+          "start": 2,
+          "solution": 2
+        },
+        {
+          "kind": "source",
+          "ports": 1,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 5,
+          "fixed": false,
+          "start": 3,
+          "solution": 3
+        },
+        {
+          "kind": "blocked",
+          "ports": 0,
+          "fixed": true,
+          "start": 0,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 1,
+          "solution": 0
+        },
+        {
+          "kind": "relay",
+          "ports": 3,
+          "fixed": false,
+          "start": 2,
+          "solution": 3
+        }
+      ],
+      "referenceMoves": 27
+    }
+  ]
+}

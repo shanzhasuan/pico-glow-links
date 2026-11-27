@@ -1,0 +1,137 @@
+[
+  {
+    "semanticId": "glow.node.1",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.1",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.2",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.2",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.2",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.3",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.5",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.5",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.5",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.6",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.6",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.10",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.11",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.11",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.12",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.13",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.13",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.13",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.14",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.17",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.18",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.18",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.18",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.23",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.23",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.23",
+    "action": "click",
+    "arguments": {}
+  },
+  {
+    "semanticId": "glow.node.24",
+    "action": "click",
+    "arguments": {}
+  }
+]
